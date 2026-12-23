@@ -1,24 +1,30 @@
 ## नमस्ते, I’m Krishna Parajuli
 
-I’m a software engineer and product leader in Kathmandu, Nepal. I co-founded [Ladenix](https://ladenix.com/), where I build tools that let developers inspect what an AI coding agent is about to install.
+I’m an engineering and product leader in Kathmandu, Nepal. I’ve spent 12 years building software and leading teams. I co-founded [Ladenix](https://ladenix.com/) to help developers check what AI coding agents install.
 
-### What I work on
+### What happens when an AI coding agent installs a package?
 
-**Software supply chain security**  
-A single install command can pull in dozens of dependencies. At Ladenix, I work on TrustHub’s pre-install checks so developers can see which packages need review and why.
+A single install command can pull in dozens of dependencies. At Ladenix, I develop [TrustHub](https://github.com/ladenix-sec/trusthub-open), which checks packages before installation and explains why it allowed, flagged or blocked each one. My work includes analyzing `pnpm` lockfiles and testing new releases.
 
-**Engineering at scale**  
-I spent eight years at ZenLedger, first as an engineer and project manager, then as a senior product owner. I built the first Go tax calculation engine and integrated it with Rails. Later, I led the rollout of Canadian tax support and worked with the team to keep calculations reliable during filing season.
+[Read the open-source client code](https://github.com/ladenix-sec/trusthub-open/tree/main/trusthub) · [Explore the tests](https://github.com/ladenix-sec/trusthub-open/tree/main/tests)
 
-**Applied research in Nepal**  
-A school bus starts its route before the first child gets on. Shortening the route doesn’t always shorten that child’s ride. In my master’s research, I compare reinforcement learning with classical routing methods on Kathmandu’s road network, measuring both total fleet time and the longest ride a student takes.
+### Eight years at ZenLedger
 
-I’ve also delivered AI training to Nepal Electricity Authority staff and worked on speech recognition for conversations that switch between Nepali and English.
+I built ZenLedger’s first tax engine in Go, integrated it with Rails and managed the engineering team. The platform served **100K+ users across four countries**, processed **10 billion+ transactions** and tracked **$50 billion+ in assets**.
 
-### Selected public work
+During filing season, one large account could occupy workers while other customers waited. We moved heavy reports to dedicated queues and limited automatic report generation for those accounts. Other customers’ reports could then run without waiting for the largest jobs to finish.
 
-- [TrustHub](https://github.com/ladenix-sec/trusthub-open) · The open-source client for our work at Ladenix.
-- [Exam centre allocation](https://github.com/moest-np/center-randomize/pull/22) · My proposed changes and tests for assigning students to exam centres in Nepal.
-- [Clang static checker](https://github.com/krishna-parajuli/clang-static-checker) · An early C++ project using Clang’s syntax tree to check function declarations.
+As Senior Product Owner, I led the Canadian tax reporting launch and the work to achieve ISO/IEC 27001:2022 certification. I also helped migrate cost basis calculations from pooled holdings to individual wallets.
 
-[Portfolio](https://krishnaparajuli.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/krishna-parajuli-84158b66/)
+### Applied AI in Nepal
+
+The shortest school bus route can still leave one child on the bus for a long time. For my master’s research, I changed the routing objective to prioritize how long students spend on board. In simulations on Kathmandu’s road network, the average longest ride fell **from 47 to 39 minutes**, with a small increase in total driving time.
+
+I also built a speech recognition prototype that labels speakers in mixed Nepali and English clinical consultations, and trained Nepal Electricity Authority staff in applied AI.
+
+### More public code
+
+- [Exam centre allocation in Nepal](https://github.com/moest-np/center-randomize/pull/22) · My proposed changes and tests for matching schools to exam centres using distance, preferences and available seats.
+- [Clang static checker](https://github.com/krishna-parajuli/clang-static-checker/blob/master/FunctionDeclarations.cpp) · A C++ tool that uses Clang’s syntax tree to flag functions with more than three parameters.
+
+[Portfolio](https://krishnaparajuli.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/krishna-parajuli-84158b66/) · [krishna@ladenix.com](mailto:krishna@ladenix.com)
