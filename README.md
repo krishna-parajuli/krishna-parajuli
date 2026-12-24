@@ -22,9 +22,8 @@ The shortest school bus route can still leave one child on the bus for a long ti
 
 I also built a speech recognition prototype that labels speakers in mixed Nepali and English clinical consultations, and trained Nepal Electricity Authority staff in applied AI.
 
-### More public code
+### Earlier work
 
-- [Exam centre allocation in Nepal](https://github.com/moest-np/center-randomize/pull/22) · My proposed changes and tests for matching schools to exam centres using distance, preferences and available seats.
-- [Clang static checker](https://github.com/krishna-parajuli/clang-static-checker/blob/master/FunctionDeclarations.cpp) · A C++ tool that uses Clang’s syntax tree to flag functions with more than three parameters.
+I built a [C++ static checker](https://github.com/krishna-parajuli/clang-static-checker/blob/master/FunctionDeclarations.cpp) that uses Clang’s syntax tree to flag functions with more than three parameters.
 
 [Portfolio](https://krishnaparajuli.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/krishna-parajuli-84158b66/) · [krishna@ladenix.com](mailto:krishna@ladenix.com)
